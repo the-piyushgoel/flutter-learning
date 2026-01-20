@@ -1,6 +1,6 @@
 # flutter_demo
 
-A new Flutter project.
+A new Flutter project,created just for learning.
 
 ## Getting Started
 
